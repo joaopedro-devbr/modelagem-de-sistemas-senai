@@ -4,9 +4,11 @@ Repositório destinado às atividades avaliativas da disciplina de Modelagem de 
 
 ## Atividades
 
-### SA1 - Etapa 1: SupportSystem e o ciclo PDCA
-- **Arquivo:** `SupportSystem_PDCA.pdf`
-- **Descrição:** Estudo de caso sobre a aplicação do ciclo PDCA (Plan, Do, Check, Act) para transformar reclamações de clientes em melhoria contínua na central de atendimento SupportSystem.
+### SA1 - Etapa 1: SupportSystem e EdUX
+- **Arquivos:** `SupportSystem_PDCA.pdf` e `EdUX_Business_Model_Canvas.pdf`
+- **Descrição:** 
+  - `SupportSystem_PDCA.pdf`: Estudo de caso sobre a aplicação do ciclo PDCA (Plan, Do, Check, Act) para transformar reclamações de clientes em melhoria contínua na central de atendimento SupportSystem.
+  - `EdUX_Business_Model_Canvas.pdf`: Modelagem de negócio da startup EdUX (cursos online de UX/UI), detalhando os 9 blocos do Business Model Canvas, as quatro perguntas norteadoras e a justificativa estratégica de cada bloco.
 
 ### SA3 - Etapa 1: Elicitação de Requisitos (Sistema de Almoxarifado)
 - **Arquivo:** `Atividade de Modelagem de Sistemas.pdf`
